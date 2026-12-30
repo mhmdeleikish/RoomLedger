@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoomLedger | قسّم مصاريف السكن</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><nav><b dir="ltr">RoomLedger</b><a href="https://github.com/mhmdeleikish/RoomLedger">الكود على GitHub ↗</a></nav>
+<header><h1>قسّم مصاريف السكن</h1><p>سجّل مين دفع، واعرف مين يحوّل لمين بالدينار الأردني حتى تتساوى الحصص.</p></header><div id="warning" role="status"></div>
+<section><aside><form id="form"><h2>دفعة جديدة</h2><label>اسم الشخص<input id="person" maxlength="40" required></label>
+<label>الوصف<input id="what" maxlength="60" placeholder="كهرباء، مياه، إيجار"></label>
+<label>المبلغ بالدينار<input id="amount" type="number" required min="0" max="100000" step="0.001"></label>
+<button>سجّل الدفعة</button></form><small>إذا شخص ما دفع، أضفه بمبلغ صفر. استخدم اسماً مختلفاً لكل شخص.</small><div id="msg" role="alert"></div></aside><article><div id="view" aria-live="polite"></div>
+<div class="tools"><button class="secondary" id="print">طباعة / PDF</button><button class="secondary" id="clear">مسح البيانات</button><button class="secondary" id="demo">تحميل المثال</button></div></article></section>
+<footer><span>بيانات تجريبية عند أول زيارة · يتم الحفظ في هذا المتصفح فقط</span><b dir="ltr">RoomLedger / 1.0</b></footer></main></body></html>
